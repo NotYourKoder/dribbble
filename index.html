@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dribbble</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  </head>
+
+  <body>
+    <div id="main-container">
+      <nav>
+        <div class="nav-left">
+          <img src="logo.png" alt="Dribbble Logo" class="logo" />
+
+          <a href="#">Explore <i class="ri-arrow-down-s-line"></i></a>
+          <a href="#">Find Talent <i class="ri-arrow-down-s-line"></i></a>
+          <a href="#">Get Hired <i class="ri-arrow-down-s-line"></i></a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="nav-right">
+          <button class="signup-btn">Sign up</button>
+          <button class="login-btn">Log in</button>
+        </div>
+      </nav>
+
+      <header id="hero-section">
+        <div class="hero-left">
+          <h1>
+            Discover the <br />
+            World's Top Designers
+          </h1>
+          <p>
+            Explore work from the most talented and accomplished <br />
+            designers ready to take on your next project.
+          </p>
+
+          <div class="toggles">
+            <button class="active">
+              <i class="ri-camera-lens-fill"></i> Shots
+            </button>
+            <button><i class="ri-user-fill"></i> Designers</button>
+            <button><i class="ri-briefcase-fill"></i> Services</button>
+          </div>
+
+          <div class="hero-search-box">
+            <input
+              type="text"
+              placeholder="What type of design are you interested in?"
+            />
+            <button><i class="ri-search-line"></i></button>
+          </div>
+
+          <div class="popular-tags">
+            <span>Popular:</span>
+            <a href="#">dashboard</a>
+            <a href="#">landing page</a>
+            <a href="#">e-commerce</a>
+            <a href="#">logo</a>
+            <a href="#">card</a>
+            <a href="#">icons</a>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <video
+            autoplay
+            loop
+            muted
+            src="https://cdn.dribbble.com/uploads/65460/original/84b638194222fa14eca1781d09b791ad.mp4?1757355964"
+          ></video>
+          <div class="designer-tag">
+            <img src="desImg.jpeg" alt="" />
+            <span>NotYourKoder</span>
+          </div>
+        </div>
+      </header>
+
+      <div id="filters">
+        <button class="popular-btn">
+          <span>Popular</span>
+          <i class="ri-arrow-down-s-line"></i>
+        </button>
+
+        <div class="filter-links">
+          <a href="#" class="active">Discover</a>
+          <a href="#">Animation</a>
+          <a href="#">Branding</a>
+          <a href="#">Illustration</a>
+          <a href="#">Mobile</a>
+          <a href="#">Print</a>
+          <a href="#">Product Design</a>
+          <a href="#">Web Design</a>
+        </div>
+
+        <button class="filters-btn">
+          <i class="ri-equalizer-line"></i>
+          <span>Filters</span>
+        </button>
+      </div>
+
+      <div id="cards-grid">
+        <div class="card">
+          <div class="card-image">
+            <img src="1.webp" alt="" />
+            <div class="overlay">
+              <h4>Disney Tourist Blog</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="author" />
+              <span>Adam Grason</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 63</span>
+              <span><i class="ri-eye-line"></i> 5.1k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <video autoplay loop muted src="1.mp4"></video>
+            <div class="overlay"><h4>Keitoto</h4></div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="" />
+              <span>Dribbble</span>
+              <span class="team-tag">TEAM</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 81</span>
+              <span><i class="ri-eye-line"></i> 7.1k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="2.webp" alt="" />
+            <div class="overlay">
+              <h4>Work OS</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="" />
+              <span>Geex Arts</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 88</span>
+              <span><i class="ri-eye-line"></i> 8.8k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <video autoplay loop muted src="2.mp4"></video>
+            <div class="overlay">
+              <h4>ECLOW*</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="author" />
+              <span>ECLOW*</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 80</span>
+              <span><i class="ri-eye-line"></i> 7.7k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="3.webp" alt="" />
+            <div class="overlay">
+              <h4>Qerra - Logo Design Wordmark</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="author" />
+              <span>Wegrow</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 89</span>
+              <span><i class="ri-eye-line"></i> 9.5k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="3.gif" alt="" />
+            <div class="overlay">
+              <h4>Social Marketplace Web and Mobile App Powered by Web3</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="" />
+              <span>Roobinium</span>
+              <span class="team-tag">TEAM</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 681</span>
+              <span><i class="ri-eye-line"></i> 3.1k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="5.gif" alt="" />
+            <div class="overlay">
+              <h4>Konto</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="" />
+              <span>Daniel Bodea</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 88</span>
+              <span><i class="ri-eye-line"></i> 8.8k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <video autoplay loop muted src="5.mp4"></video>
+            <div class="overlay">
+              <h4>Slow fashion for fast life</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="author" />
+              <span>Now Trending</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 80</span>
+              <span><i class="ri-eye-line"></i> 7.7k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="6.webp" alt="" />
+            <div class="overlay">
+              <h4>UI-UX for an Education Product ✦ Lerno</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="author" />
+              <span>Halo UI/UX</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 89</span>
+              <span><i class="ri-eye-line"></i> 9.5k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="6.gif" alt="" />
+            <div class="overlay">
+              <h4>BullXT - Web3 Wallet Tools Component</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="" />
+              <span>Dipa UI/UX</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 88</span>
+              <span><i class="ri-eye-line"></i> 8.8k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img src="7.webp" alt="" />
+            <div class="overlay">
+              <h4>9CAP logo and website hero</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="" />
+              <span>Wegrow</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 88</span>
+              <span><i class="ri-eye-line"></i> 8.8k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-image">
+            <img
+              src="https://cdn.dribbble.com/userupload/45212534/file/a7dbc0a3911c462a47cecfe714866fb9.jpg?resize=1024x786&vertical=center"
+              alt=""
+            />
+            <div class="overlay">
+              <h4>King's Peace rum</h4>
+            </div>
+          </div>
+          <div class="card-info">
+            <div class="author">
+              <img src="desImg.jpeg" alt="" />
+              <span>Dalibass Design Studio</span>
+              <span class="pro-tag">PRO</span>
+            </div>
+            <div class="stats-visible">
+              <span><i class="ri-heart-3-line"></i> 88</span>
+              <span><i class="ri-eye-line"></i> 8.8k</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
